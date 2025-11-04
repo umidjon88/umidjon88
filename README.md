@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## My Projects 🚀
+
+### 🧩 To-Do App
+A simple and clean task manager built with HTML, CSS, and JavaScript.  
+🔗 [View Code](https://github.com/umidjon88/todo-app)  
+🌐 [Live Demo](https://umidjon88.github.io/todo-app)
